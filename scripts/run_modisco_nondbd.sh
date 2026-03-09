@@ -8,7 +8,7 @@ ml system cairo
 
 
 tf_name=$1
-shap_dir=/oak/stanford/groups/akundaje/ziwei75/bet_seq_model/interpretation/2025_8_2/interpretation/
+shap_dir=../interpretation/2025_8_2/interpretation/
 shap_score=$shap_dir/cnn_promoter_library_${tf_name}_nondbd_merged_shap_scores.h5
 output_url=${BET_SEQ_URL}/interpretation/2025_8_2/interpretation/
 
@@ -19,4 +19,4 @@ modisco_output=$shap_dir/modisco_results/${name}_modisco_results.h5
 modisco motifs -i $shap_score -w 128 -n 50000 -o $modisco_output
 
 mkdir -p $shap_dir/modisco_results/report_${name}_5k
-modisco report -i $modisco_output -o $shap_dir/modisco_results/report_${name}_5k/ -s $output_url/modisco_results/report_${name}_5k/ -m /oak/stanford/groups/akundaje/ziwei75/resources/motif_archetypes/motifs.meme.txt
+modisco report -i $modisco_output -o $shap_dir/modisco_results/report_${name}_5k/ -s $output_url/modisco_results/report_${name}_5k/ -m ../resources/motif_archetypes/motifs.meme.txt
