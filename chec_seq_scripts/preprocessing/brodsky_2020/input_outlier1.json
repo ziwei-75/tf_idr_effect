@@ -1,0 +1,11 @@
+{
+    "0": {
+        "signal": {
+            "source": ["../../../data/chec_seq_data/raw/brodsky_2020/Msn2_merged.plus.bw",
+                       "../../../data/chec_seq_data/raw/brodsky_2020/Msn2_merged.minus.bw"]
+        },
+        "loci": {
+            "source": ["../../../data/chec_seq_data/processed/peaks/brodsky_2020/Msn2_chec_tf_peaks_peaks.narrowPeak"]    
+        }
+    }
+}
