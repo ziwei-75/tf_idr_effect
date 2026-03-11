@@ -1,0 +1,19 @@
+{
+    "0": {
+        "signal": {
+            "source": ["../../../data/chec_seq_data/raw/brodsky_2020/Msn2_60s.plus.bw",
+		    "../../../data/chec_seq_data/raw/brodsky_2020/Msn2_60s.minus.bw"]
+        },
+        "loci": {
+            "source": ["../../../data/chec_seq_data/processed/peaks/brodsky_2020/Msn2_60s_chec_tf_peaks_peaks.inliers.narrowPeak"]
+        },
+        "background_loci": {
+            "source": ["../../../data/chec_seq_data/processed/negatives/brodsky_2020/Msn2_60s/gc_negatives.bed"],
+            "ratio": [0.25]
+        },
+	"bias":{
+		"source":[],
+        "smoothing": [null, null]
+	}
+    }
+}

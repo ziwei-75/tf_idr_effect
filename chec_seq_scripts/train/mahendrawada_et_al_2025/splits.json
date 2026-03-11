@@ -1,0 +1,127 @@
+{
+    "0": {
+        "train": [
+            "chrIX",
+            "chrXIII",
+            "chrI",
+            "chrV",
+            "chrIV",
+            "chrXIV",
+            "chrXII",
+            "chrM",
+            "chrVIII"
+        ],
+        "val": [
+            "chrVII",
+            "chrXVI",
+            "chrIII",
+            "chrVI"
+        ],
+        "test": [
+            "chrXV",
+            "chrII",
+            "chrX",
+            "chrXI"
+        ]
+    },
+    "1": {
+        "train": [
+            "chrIX",
+            "chrXIII",
+            "chrI",
+            "chrXV",
+            "chrIV",
+            "chrII",
+            "chrXII",
+            "chrXI",
+            "chrX",
+            "chrVIII"
+        ],
+        "val": [
+            "chrXIV",
+            "chrV",
+            "chrM"
+        ],
+        "test": [
+            "chrVII",
+            "chrXVI",
+            "chrIII",
+            "chrVI"
+        ]
+    },
+    "2": {
+        "train": [
+            "chrIX",
+            "chrXIII",
+            "chrVI",
+            "chrXV",
+            "chrI",
+            "chrVII",
+            "chrII",
+            "chrXVI",
+            "chrIII",
+            "chrXI",
+            "chrX"
+        ],
+        "val": [
+            "chrIV",
+            "chrXII",
+            "chrVIII"
+        ],
+        "test": [
+            "chrXIV",
+            "chrV",
+            "chrM"
+        ]
+    },
+    "3": {
+        "train": [
+            "chrVI",
+            "chrXV",
+            "chrV",
+            "chrXIV",
+            "chrII",
+            "chrVII",
+            "chrXVI",
+            "chrIII",
+            "chrXI",
+            "chrM",
+            "chrX"
+        ],
+        "val": [
+            "chrXIII",
+            "chrIX",
+            "chrI"
+        ],
+        "test": [
+            "chrIV",
+            "chrXII",
+            "chrVIII"
+        ]
+    },
+    "4": {
+        "train": [
+            "chrVI",
+            "chrV",
+            "chrIV",
+            "chrXIV",
+            "chrVII",
+            "chrXVI",
+            "chrXII",
+            "chrIII",
+            "chrM",
+            "chrVIII"
+        ],
+        "val": [
+            "chrXV",
+            "chrII",
+            "chrX",
+            "chrXI"
+        ],
+        "test": [
+            "chrXIII",
+            "chrIX",
+            "chrI"
+        ]
+    }
+}

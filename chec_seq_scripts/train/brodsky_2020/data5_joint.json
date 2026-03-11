@@ -1,0 +1,19 @@
+{
+    "0": {
+        "signal": {
+            "source": ["../../../data/chec_seq_data/raw/brodsky_2020/Msn2_nonDBD_60s.plus.bw",
+		    "../../../data/chec_seq_data/raw/brodsky_2020/Msn2_nonDBD_60s.minus.bw"]
+        },
+        "loci": {
+            "source": ["../../../interpretation/2025_8_2/chec_seq_bet_seq_joint_interpretation/chec_seq_model_interpretation_joint_tiling_regions.bed"]
+        },
+        "background_loci": {
+            "source": ["../../../data/chec_seq_data/processed/negatives/brodsky_2020/Msn2_nonDBD_60s/gc_negatives.bed"],
+            "ratio": [0.25]
+        },
+	"bias":{
+		"source":[],
+        "smoothing": [null, null]
+	}
+    }
+}
