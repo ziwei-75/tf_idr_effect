@@ -181,4 +181,4 @@ sequences = np.array(sequences)
 counts_shap_scores = get_differentail_shap_with_idx(model,sequences,shap_idx1,shap_idx2)
 task_name = "%s_%s_%s_differential_shap"%(model_name,exp_type1,exp_type2)
 output_prefix="../interpretation/2025_8_2/differential_interpretation/"
-save_shap_score(output_prefix,sequences,counts_shap_scores,task_name)
+#save_shap_score(output_prefix,sequences,counts_shap_scores,task_name)

@@ -148,4 +148,4 @@ else:
 counts_shap_scores = -np.array(counts_shap_scores)
 output_prefix="../interpretation/2025_8_2/interpretation/"
 task_name= "cnn_promoter_library_%s_nondbd_fold%s_shap"%(tf_name,fold_number)
-save_shap_score(output_prefix,sequences,counts_shap_scores,task_name)
+#save_shap_score(output_prefix,sequences,counts_shap_scores,task_name)

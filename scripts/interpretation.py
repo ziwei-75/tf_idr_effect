@@ -217,4 +217,4 @@ counts_shap_scores = get_shap_with_idx(model,sequences,shap_idx)
 counts_shap_scores = - np.array(counts_shap_scores)
 task_name="%s_%s_shap"%(model_name,exp_type)
 output_prefix="../interpretation/2025_8_2/interpretation/"
-save_shap_score(output_prefix,sequences,counts_shap_scores,task_name)
+#save_shap_score(output_prefix,sequences,counts_shap_scores,task_name)
