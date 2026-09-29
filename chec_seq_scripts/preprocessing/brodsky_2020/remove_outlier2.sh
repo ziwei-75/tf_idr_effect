@@ -7,4 +7,4 @@ bpnet-outliers \
     --chroms $(paste -s -d ' ' ../../../data/ref_data/saccer3/chroms.txt) \
     --sequence-len 596 \
     --global-sample-weight 1.0 \
-    --output-bed ../../../data/chec_seq_data/processed/peaks/brodsky_2020/Msn2_60s_chec_tf_peaks_peaks.inliers.narrowPeak
+    --output-bed ../../../data/chec_seq_data/processed/peaks/brodsky_2020/msn2_DBD.inliers.narrowPeak

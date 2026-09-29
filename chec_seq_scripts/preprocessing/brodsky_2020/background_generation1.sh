@@ -7,12 +7,14 @@ bpnet-gc-reference \
         --inputlen 596 \
 	--stride 250
 
-
-mkdir -p ../../../data/chec_seq_data/processed/negatives/brodsky_2020/Msn2_merged/
+peak=../../../data/chec_seq_data/processed/peaks/brodsky_2020/com2.inliers.narrowPeak
+filtered_peak=../../../data/chec_seq_data/processed/peaks/brodsky_2020/com2.inliers.no_chrM.narrowPeak
+mkdir -p ../../../data/chec_seq_data/processed/negatives/brodsky_2020/com2/
+awk '$1 != "chrM"' $peak > $filtered_peak
 bpnet-gc-background \
         --ref_fasta ../../../data/ref_data/saccer3/sacCer3.fa \
-        --peaks_bed  ../../../data/chec_seq_data/processed/peaks/brodsky_2020/Msn2_chec_tf_peaks_peaks.inliers.narrowPeak \
-        --out_dir ../../../data/chec_seq_data/processed/negatives/brodsky_2020/Msn2_merged/ \
+        --peaks_bed  $filtered_peak \
+        --out_dir ../../../data/chec_seq_data/processed/negatives/brodsky_2020/com2/ \
         --ref_gc_bed ../../../data/ref_data/saccer3/genomewide_gc_stride_250_flank_size_298.gc.bed \
         --output_prefix gc_negatives \
 	--flank_size 298 \

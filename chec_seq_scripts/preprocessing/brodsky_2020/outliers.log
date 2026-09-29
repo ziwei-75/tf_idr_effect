@@ -1,0 +1,88 @@
+INFO:2026-05-19 03:10:38,926:[outliers.py:221 -       outliers_main() ] Computing counts for each peak
+INFO:2026-05-19 03:10:41,309:[outliers.py:245 -       outliers_main() ] 0.99 quantile 47972.0
+INFO:2026-05-19 03:10:41,309:[outliers.py:249 -       outliers_main() ] quantile idx 9157
+INFO:2026-05-19 03:10:41,309:[outliers.py:253 -       outliers_main() ] scaled_value 57448.2
+INFO:2026-05-19 03:10:41,309:[outliers.py:259 -       outliers_main() ] max_idx 9226
+INFO:2026-05-19 03:10:41,309:[outliers.py:262 -       outliers_main() ] original size 9251
+INFO:2026-05-19 03:10:41,309:[outliers.py:264 -       outliers_main() ] new size 9226
+INFO:2026-05-19 03:10:41,309:[outliers.py:270 -       outliers_main() ] Saving output bed file ... ../../../data/chec_seq_data/processed/peaks/brodsky_2020/com2.inliers.narrowPeak
+INFO:2026-05-19 03:10:48,468:[outliers.py:221 -       outliers_main() ] Computing counts for each peak
+INFO:2026-05-19 03:10:52,853:[outliers.py:245 -       outliers_main() ] 0.99 quantile 3472.2600000000057
+INFO:2026-05-19 03:10:52,854:[outliers.py:249 -       outliers_main() ] quantile idx 18410
+INFO:2026-05-19 03:10:52,854:[outliers.py:253 -       outliers_main() ] scaled_value 4166.4
+INFO:2026-05-19 03:10:52,854:[outliers.py:259 -       outliers_main() ] max_idx 18514
+INFO:2026-05-19 03:10:52,854:[outliers.py:262 -       outliers_main() ] original size 18597
+INFO:2026-05-19 03:10:52,854:[outliers.py:264 -       outliers_main() ] new size 18514
+INFO:2026-05-19 03:10:52,854:[outliers.py:270 -       outliers_main() ] Saving output bed file ... ../../../data/chec_seq_data/processed/peaks/brodsky_2020/msn2_DBD_peaks.inliers.narrowPeak
+INFO:2026-05-19 03:10:59,649:[outliers.py:221 -       outliers_main() ] Computing counts for each peak
+INFO:2026-05-19 03:11:03,695:[outliers.py:245 -       outliers_main() ] 0.99 quantile 2097.5099999999984
+INFO:2026-05-19 03:11:03,696:[outliers.py:249 -       outliers_main() ] quantile idx 17077
+INFO:2026-05-19 03:11:03,696:[outliers.py:253 -       outliers_main() ] scaled_value 2517.6
+INFO:2026-05-19 03:11:03,696:[outliers.py:259 -       outliers_main() ] max_idx 17142
+INFO:2026-05-19 03:11:03,696:[outliers.py:262 -       outliers_main() ] original size 17250
+INFO:2026-05-19 03:11:03,696:[outliers.py:264 -       outliers_main() ] new size 17142
+INFO:2026-05-19 03:11:03,696:[outliers.py:270 -       outliers_main() ] Saving output bed file ... ../../../data/chec_seq_data/processed/peaks/brodsky_2020/msn2_DBD_60s.inliers.narrowPeak
+INFO:2026-05-19 03:11:40,997:[outliers.py:221 -       outliers_main() ] Computing counts for each peak
+INFO:2026-05-19 03:11:45,108:[outliers.py:245 -       outliers_main() ] 0.99 quantile 1187.3249999999953
+INFO:2026-05-19 03:11:45,109:[outliers.py:249 -       outliers_main() ] quantile idx 17391
+INFO:2026-05-19 03:11:45,109:[outliers.py:253 -       outliers_main() ] scaled_value 1423.8
+INFO:2026-05-19 03:11:45,109:[outliers.py:259 -       outliers_main() ] max_idx 17480
+INFO:2026-05-19 03:11:45,109:[outliers.py:262 -       outliers_main() ] original size 17568
+INFO:2026-05-19 03:11:45,109:[outliers.py:264 -       outliers_main() ] new size 17480
+INFO:2026-05-19 03:11:45,109:[outliers.py:270 -       outliers_main() ] Saving output bed file ... ../../../data/chec_seq_data/processed/peaks/brodsky_2020//msn2_DBD_90s.inliers.narrowPeak
+INFO:2026-05-19 03:12:20,990:[outliers.py:221 -       outliers_main() ] Computing counts for each peak
+INFO:2026-05-19 03:12:23,135:[outliers.py:245 -       outliers_main() ] 0.99 quantile 73572.01500000001
+INFO:2026-05-19 03:12:23,135:[outliers.py:249 -       outliers_main() ] quantile idx 7606
+INFO:2026-05-19 03:12:23,135:[outliers.py:253 -       outliers_main() ] scaled_value 88249.8
+INFO:2026-05-19 03:12:23,135:[outliers.py:259 -       outliers_main() ] max_idx 7625
+INFO:2026-05-19 03:12:23,136:[outliers.py:262 -       outliers_main() ] original size 7684
+INFO:2026-05-19 03:12:23,136:[outliers.py:264 -       outliers_main() ] new size 7625
+INFO:2026-05-19 03:12:23,136:[outliers.py:270 -       outliers_main() ] Saving output bed file ... ../../../data/chec_seq_data/processed/peaks/brodsky_2020/msn2_FL.inliers.narrowPeak
+INFO:2026-05-19 03:12:45,455:[outliers.py:221 -       outliers_main() ] Computing counts for each peak
+INFO:2026-05-19 03:12:48,166:[outliers.py:245 -       outliers_main() ] 0.99 quantile 9911.25
+INFO:2026-05-19 03:12:48,166:[outliers.py:249 -       outliers_main() ] quantile idx 10915
+INFO:2026-05-19 03:12:48,166:[outliers.py:253 -       outliers_main() ] scaled_value 11898.0
+INFO:2026-05-19 03:12:48,166:[outliers.py:259 -       outliers_main() ] max_idx 10948
+INFO:2026-05-19 03:12:48,166:[outliers.py:262 -       outliers_main() ] original size 11026
+INFO:2026-05-19 03:12:48,167:[outliers.py:264 -       outliers_main() ] new size 10948
+INFO:2026-05-19 03:12:48,167:[outliers.py:270 -       outliers_main() ] Saving output bed file ... ../../../data/chec_seq_data/processed/peaks/brodsky_2020/msn2_FL_60s.inliers.narrowPeak
+INFO:2026-05-19 03:13:06,692:[outliers.py:221 -       outliers_main() ] Computing counts for each peak
+INFO:2026-05-19 03:13:08,923:[outliers.py:245 -       outliers_main() ] 0.99 quantile 11340.189999999999
+INFO:2026-05-19 03:13:08,923:[outliers.py:249 -       outliers_main() ] quantile idx 8689
+INFO:2026-05-19 03:13:08,923:[outliers.py:253 -       outliers_main() ] scaled_value 13607.4
+INFO:2026-05-19 03:13:08,923:[outliers.py:259 -       outliers_main() ] max_idx 8732
+INFO:2026-05-19 03:13:08,923:[outliers.py:262 -       outliers_main() ] original size 8778
+INFO:2026-05-19 03:13:08,923:[outliers.py:264 -       outliers_main() ] new size 8732
+INFO:2026-05-19 03:13:08,923:[outliers.py:270 -       outliers_main() ] Saving output bed file ... ../../../data/chec_seq_data/processed/peaks/brodsky_2020/msn2_IDR.inliers.narrowPeak
+INFO:2026-05-19 03:13:20,165:[outliers.py:221 -       outliers_main() ] Computing counts for each peak
+INFO:2026-05-19 03:13:22,354:[outliers.py:245 -       outliers_main() ] 0.99 quantile 5283.320000000007
+INFO:2026-05-19 03:13:22,354:[outliers.py:249 -       outliers_main() ] quantile idx 8355
+INFO:2026-05-19 03:13:22,354:[outliers.py:253 -       outliers_main() ] scaled_value 6345.599999999999
+INFO:2026-05-19 03:13:22,354:[outliers.py:259 -       outliers_main() ] max_idx 8431
+INFO:2026-05-19 03:13:22,354:[outliers.py:262 -       outliers_main() ] original size 8440
+INFO:2026-05-19 03:13:22,354:[outliers.py:264 -       outliers_main() ] new size 8431
+INFO:2026-05-19 03:13:22,354:[outliers.py:270 -       outliers_main() ] Saving output bed file ... ../../../data/chec_seq_data/processed/peaks/brodsky_2020/msn2_IDR_60s.inliers.narrowPeak
+INFO:2026-05-19 03:14:00,736:[outliers.py:221 -       outliers_main() ] Computing counts for each peak
+INFO:2026-05-19 03:14:02,942:[outliers.py:245 -       outliers_main() ] 0.99 quantile 2544.8099999999995
+INFO:2026-05-19 03:14:02,942:[outliers.py:249 -       outliers_main() ] quantile idx 8481
+INFO:2026-05-19 03:14:02,942:[outliers.py:253 -       outliers_main() ] scaled_value 3051.0
+INFO:2026-05-19 03:14:02,942:[outliers.py:259 -       outliers_main() ] max_idx 8529
+INFO:2026-05-19 03:14:02,943:[outliers.py:262 -       outliers_main() ] original size 8568
+INFO:2026-05-19 03:14:02,943:[outliers.py:264 -       outliers_main() ] new size 8529
+INFO:2026-05-19 03:14:02,943:[outliers.py:270 -       outliers_main() ] Saving output bed file ... ../../../data/chec_seq_data/processed/peaks/brodsky_2020/msn2_IDR_90s.inliers.narrowPeak
+INFO:2026-05-19 03:14:10,252:[outliers.py:221 -       outliers_main() ] Computing counts for each peak
+INFO:2026-05-19 03:14:13,769:[outliers.py:245 -       outliers_main() ] 0.99 quantile 9894.999999999995
+INFO:2026-05-19 03:14:13,769:[outliers.py:249 -       outliers_main() ] quantile idx 13919
+INFO:2026-05-19 03:14:13,769:[outliers.py:253 -       outliers_main() ] scaled_value 11866.8
+INFO:2026-05-19 03:14:13,769:[outliers.py:259 -       outliers_main() ] max_idx 13972
+INFO:2026-05-19 03:14:13,769:[outliers.py:262 -       outliers_main() ] original size 14061
+INFO:2026-05-19 03:14:13,769:[outliers.py:264 -       outliers_main() ] new size 13972
+INFO:2026-05-19 03:14:13,769:[outliers.py:270 -       outliers_main() ] Saving output bed file ... ../../../data/chec_seq_data/processed/peaks/brodsky_2020/msn4.inliers.narrowPeak
+INFO:2026-05-19 03:25:26,608:[outliers.py:221 -       outliers_main() ] Computing counts for each peak
+INFO:2026-05-19 03:25:30,887:[outliers.py:245 -       outliers_main() ] 0.99 quantile 3472.2600000000057
+INFO:2026-05-19 03:25:30,887:[outliers.py:249 -       outliers_main() ] quantile idx 18410
+INFO:2026-05-19 03:25:30,887:[outliers.py:253 -       outliers_main() ] scaled_value 4166.4
+INFO:2026-05-19 03:25:30,887:[outliers.py:259 -       outliers_main() ] max_idx 18514
+INFO:2026-05-19 03:25:30,887:[outliers.py:262 -       outliers_main() ] original size 18597
+INFO:2026-05-19 03:25:30,887:[outliers.py:264 -       outliers_main() ] new size 18514
+INFO:2026-05-19 03:25:30,888:[outliers.py:270 -       outliers_main() ] Saving output bed file ... ../../../data/chec_seq_data/processed/peaks/brodsky_2020/msn2_DBD.inliers.narrowPeak

@@ -1,0 +1,16 @@
+{
+    "0": {
+        "signal": {
+            "source": ["../../../data/chec_seq_data/raw/mahendrawada_et_al_2025/com2.plus.bw",
+                       "../../../data/chec_seq_data/raw/mahendrawada_et_al_2025/com2.minus.bw"]
+        },
+        "loci": {
+            "source": ["../../../data/chec_seq_data/processed/peaks/mahendrawada_et_al_2025/com2_peaks.narrowPeak"]
+        },
+        "bias": {
+            "source": ["../../../data/chec_seq_data/raw/mahendrawada_et_al_2025/freeMNase.plus.bw",
+                       "../../../data/chec_seq_data/raw/mahendrawada_et_al_2025/freeMNase.minus.bw"],
+            "smoothing": [null, null]
+        }
+    }
+}
