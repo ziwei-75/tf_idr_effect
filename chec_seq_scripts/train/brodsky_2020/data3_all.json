@@ -1,19 +1,22 @@
 {
     "0": {
         "signal": {
-            "source": ["../../../data/chec_seq_data/raw/brodsky_2020/Msn2_DBD_60s.plus.bw",
-		    "../../../data/chec_seq_data/raw/brodsky_2020/Msn2_DBD_60s.minus.bw"]
+            "source": [
+                "../../../data/chec_seq_data/raw/brodsky_2020/msn2_DBD_60s.plus.bw",
+                "../../../data/chec_seq_data/raw/brodsky_2020/msn2_DBD_60s.minus.bw"
+            ]
         },
         "loci": {
-            "source": ["./Msn2_DBD_60s_combined_input.bed"]
+            "source": [
+                "../../../data/chec_seq_data/processed/peaks/brodsky_2020/data3_task0_combined_input.bed"
+            ]
         },
-        "background_loci": {
-            "source": ["../../../data/chec_seq_data/processed/negatives/brodsky_2020/Msn2_DBD_60s/gc_negatives.bed"],
-            "ratio": [0.25]
-        },
-	"bias":{
-		"source":[],
-        "smoothing": [null, null]
-	}
+        "bias": {
+            "source": [],
+            "smoothing": [
+                null,
+                null
+            ]
+        }
     }
 }

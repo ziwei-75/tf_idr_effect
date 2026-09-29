@@ -4,14 +4,14 @@
 #SBATCH -G 1
 #SBATCH --mem=60GB
 #SBATCH --partition=akundaje,owners,gpu
-#SBATCH -C GPU_MEM:16GB|GPU_MEM:80GB
-module load cuda/11.2.0 
+module load cuda/11.2.0
 module load cudnn/8.1.1.33
 module load system pango
 module load system cairo
 
 DATA_DIR=../../../data/chec_seq_data/processed/peaks/brodsky_2020/
-MODEL_DIR=../../../chec_seq_models/v1/brodsky_2020/Msn2_nonDBD_90s/
+MODEL_DIR=../../../chec_seq_models/v1/brodsky_2020/msn2_FL_60s/
+PEAK=$DATA_DIR/msn2_FL_60s.inliers.narrowPeak
 REFERENCE_DIR=../../../data/ref_data/saccer3/
 CHROM_SIZES=$REFERENCE_DIR/sacCer3.chrom.sizes
 REFERENCE_GENOME=$REFERENCE_DIR/sacCer3.fa
@@ -31,17 +31,17 @@ bpnet-train \
         --model-arch-params-json $MODEL_PARAMS \
         --sequence-generator-name BPNet \
         --model-output-filename model \
-        --input-seq-len 596  \
+        --input-seq-len 596 \
         --output-len 250 \
         --shuffle \
         --threads 10 \
         --epochs 1000 \
-	--batch-size 256 \
-	--reverse-complement-augmentation \
-	--early-stopping-patience 30 \
-	--reduce-lr-on-plateau-patience 15 \
+        --batch-size 256 \
+        --reverse-complement-augmentation \
+        --early-stopping-patience 30 \
+        --reduce-lr-on-plateau-patience 15 \
         --learning-rate 0.001 \
-	--max-jitter 150
+        --max-jitter 150
 
 for split in 000 001 002 003 004;
     do echo "Predicting for split $split";
@@ -63,13 +63,13 @@ for split in 000 001 002 003 004;
                 --generate-predicted-profile-bigWigs
 done
 
-for split in 000 001 002 003 004;do
+for split in 000 001 002 003 004; do
         SHAP_DIR=$MODEL_DIR/shap_split${split}
         mkdir -p $SHAP_DIR
         bpnet-shap \
                 --reference-genome $REFERENCE_GENOME \
-                --model $MODEL_DIR/model_split${split}  \
-                --bed-file $DATA_DIR/Msn2_nonDBD_90s_chec_tf_peaks_peaks.inliers.narrowPeak \
+                --model $MODEL_DIR/model_split${split} \
+                --bed-file $DATA_DIR/msn2_FL_60s.inliers.narrowPeak \
                 --chroms $(paste -s -d ' ' ./chroms_without_chrM.txt) \
                 --output-dir $SHAP_DIR \
                 --input-seq-len 596 \
@@ -78,4 +78,3 @@ for split in 000 001 002 003 004;do
                 --input-data $INPUT_DATA \
                 --generate-shap-bigWigs
 done
-
