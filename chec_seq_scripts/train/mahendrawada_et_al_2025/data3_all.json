@@ -1,0 +1,25 @@
+{
+    "0": {
+        "signal": {
+            "source": [
+                "../../../data/chec_seq_data/raw/mahendrawada_et_al_2025/msn2-37C.plus.bw",
+                "../../../data/chec_seq_data/raw/mahendrawada_et_al_2025/msn2-37C.minus.bw"
+            ]
+        },
+        "loci": {
+            "source": [
+                "../../../data/chec_seq_data/processed/peaks/mahendrawada_et_al_2025/data3_task0_combined_input.bed"
+            ]
+        },
+        "bias": {
+            "source": [
+                "../../../data/chec_seq_data/raw/mahendrawada_et_al_2025/freeMNase.plus.bw",
+                "../../../data/chec_seq_data/raw/mahendrawada_et_al_2025/freeMNase.minus.bw"
+            ],
+            "smoothing": [
+                null,
+                null
+            ]
+        }
+    }
+}

@@ -8,7 +8,6 @@
             "chrIV",
             "chrXIV",
             "chrXII",
-            "chrM",
             "chrVIII"
         ],
         "val": [
@@ -39,8 +38,7 @@
         ],
         "val": [
             "chrXIV",
-            "chrV",
-            "chrM"
+            "chrV"
         ],
         "test": [
             "chrVII",
@@ -70,8 +68,7 @@
         ],
         "test": [
             "chrXIV",
-            "chrV",
-            "chrM"
+            "chrV"
         ]
     },
     "3": {
@@ -85,7 +82,6 @@
             "chrXVI",
             "chrIII",
             "chrXI",
-            "chrM",
             "chrX"
         ],
         "val": [
@@ -109,7 +105,6 @@
             "chrXVI",
             "chrXII",
             "chrIII",
-            "chrM",
             "chrVIII"
         ],
         "val": [
