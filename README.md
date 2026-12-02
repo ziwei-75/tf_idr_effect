@@ -26,4 +26,19 @@ This project is licensed under the MIT License. See the `LICENSE` file for detai
 For questions or feedback, please contact the project maintainer at ziwei75@stanford.edu.
 
 ## How to Cite
-A preprint for this project will be available soon. In the meantime, if you use AffinityNet or this codebase in your work, please link to this repository. Check back shortly for the formal citation!
+## Citation
+
+Our preprint is available on bioRxiv:
+> **Michael G. B. Hayes, Ziwei Chen, Albert A. Lee, Stephen Plassmeyer, Scott Longwell, Alex S. Holehouse, Anshul Kundaje, and Polly M. Fordyce.** *Intrinsically disordered regions within transcription factors impact DNA binding through both autoinhibition and independent DNA binding.* bioRxiv (2026). doi: [10.64898/2026.11.20.768217](https://doi.org/10.64898/2026.11.20.768217)
+
+If you use AffinityNet or this codebase in your work, please cite:
+
+```bibtex
+@article{hayes2026intrinsically,
+  title   = {Intrinsically disordered regions within transcription factors impact DNA binding through both autoinhibition and independent DNA binding},
+  author  = {Hayes, Michael G. B. and Chen, Ziwei and Lee, Albert A. and Plassmeyer, Stephen and Longwell, Scott and Holehouse, Alex S. and Kundaje, Anshul and Fordyce, Polly M.},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.11.20.768217},
+  url     = {[https://www.biorxiv.org/content/10.64898/2026.11.20.768217v1](https://www.biorxiv.org/content/10.64898/2026.11.20.768217v1)}
+}
